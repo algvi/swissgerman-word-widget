@@ -1,0 +1,40 @@
+{
+ "skill": "73165ebf.06e3e838",
+ "harness": "1.1",
+ "name": "German Word Library",
+ "prompt": "A home screen widget that teaches me German words with Swiss German and two example sentences (German and Swiss German). The main word database is in Notion. Each day the widget takes 40 words that are due. My Know / Don't know answers are saved to Notion, and the words I know show up less often. Every day brings a different 40 words from Notion (in the order of the Slot column), and a button gives the next 40 on demand. Words I add in Notion come first until I answer them. All text on a card starts on one line with the text in the yellow sign. The count of words left for the day goes down with each answer (39 of 40, 38 and so on).",
+ "look": {
+  "level": 3,
+  "style": "Green station sign",
+  "idea": "One German word, its Swiss form, know it?",
+  "hero": "the German word on a yellow sign",
+  "archetype": "headline",
+  "palette": "deep blue, yellow sign, white ink",
+  "type": "default, word bold"
+ },
+ "hosts": [],
+ "location": false,
+ "settings": [],
+ "connector": {
+  "name": "Notion",
+  "tools": [
+   "notion-query-data-sources",
+   "notion-create-pages"
+  ],
+  "reads": [
+   "notion-query-data-sources"
+  ]
+ },
+ "updates": [
+  {
+   "kind": "poll",
+   "origin": "inferred",
+   "minutes": 60
+  },
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 1440
+  }
+ ]
+}
