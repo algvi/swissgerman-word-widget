@@ -1,5 +1,8 @@
 # German Word Library
 
+<img width="3000" height="1350" alt="image" src="https://github.com/user-attachments/assets/7f37cbd6-327e-46e1-860a-b8bc20006380" />
+
+
 An iPhone Home Screen and Lock Screen widget for the Claude app that teaches German words.
 
 - 40 new words a day, a different batch each day, with a button for the next 40
